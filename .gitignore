@@ -1,0 +1,8 @@
+node_modules/
+.opencode/
+.env
+.env.*
+.credentials.json*
+auth.json
+*.log
+*.sqlite*
